@@ -171,7 +171,7 @@ The optimised production build will be output to the `build/` folder.
 
 ## 👤 Author
 
-Built by [Your Name] as part of the **Meta Front-End Developer Professional Certificate**.
+Built by Ahmed Eid as part of the **Meta Front-End Developer Professional Certificate**.
 
 ---
 
