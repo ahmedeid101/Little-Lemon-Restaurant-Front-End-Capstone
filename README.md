@@ -1,4 +1,4 @@
-# 🍋 Little Lemon Restaurant – Front-End Capstone
+# Little Lemon Restaurant – Front-End Capstone
 
 A responsive React web application for the **Little Lemon** Mediterranean restaurant in Chicago.  
 Built as the capstone project for the **Meta Front-End Developer Professional Certificate** on Coursera.
@@ -12,30 +12,6 @@ Little Lemon is a family-owned Mediterranean restaurant. This web app allows cus
 - Browse the restaurant homepage with weekly specials and testimonials
 - **Reserve a table** through a fully-validated booking form
 - Receive a confirmation page after a successful booking
-
----
-
-## 🚀 Features
-
-| Feature | Details |
-|---|---|
-| **Responsive Design** | Mobile-first layout, works on all screen sizes |
-| **Table Booking Form** | Date, time, guests, seating preference, contact info |
-| **Form Validation** | Client-side validation with meaningful error messages |
-| **Accessibility** | ARIA attributes, skip-nav link, keyboard navigation, live regions |
-| **Unit Tests** | 30+ tests covering rendering, validation, API, and accessibility |
-| **State Management** | `useReducer` for available time slots |
-| **React Router** | Multi-page SPA with routes for Home, Booking, and Confirmation |
-
----
-
-## 🛠 Tech Stack
-
-- **React 18** – UI library
-- **React Router DOM v6** – Client-side routing
-- **React Testing Library + Jest** – Unit & integration tests
-- **CSS Custom Properties** – Design tokens / theming
-- **Google Fonts** – Markazi Text (display) + Karla (body)
 
 ---
 
@@ -72,9 +48,32 @@ little-lemon/
 └── README.md
 ```
 
+## Features
+
+| Feature | Details |
+|---|---|
+| **Responsive Design** | Mobile-first layout, works on all screen sizes |
+| **Table Booking Form** | Date, time, guests, seating preference, contact info |
+| **Form Validation** | Client-side validation with meaningful error messages |
+| **Accessibility** | ARIA attributes, skip-nav link, keyboard navigation, live regions |
+| **Unit Tests** | 30+ tests covering rendering, validation, API, and accessibility |
+| **State Management** | `useReducer` for available time slots |
+| **React Router** | Multi-page SPA with routes for Home, Booking, and Confirmation |
+
 ---
 
-## ⚙️ Getting Started
+##  Tech Stack
+
+- **React 18** – UI library
+- **React Router DOM v6** – Client-side routing
+- **React Testing Library + Jest** – Unit & integration tests
+- **CSS Custom Properties** – Design tokens / theming
+- **Google Fonts** – Markazi Text (display) + Karla (body)
+
+
+---
+
+##  Getting Started
 
 ### Prerequisites
 
@@ -109,7 +108,7 @@ npm -v
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 Run all unit tests:
 ```bash
@@ -144,10 +143,10 @@ The optimised production build will be output to the `build/` folder.
 |---|---|
 | UX/UI design implemented | ✅ Little Lemon brand colours, typography, layout |
 | Accessibility tags applied | ✅ ARIA roles, labels, live regions, skip-nav |
-| Unit tests present | ✅ 30+ tests in `src/tests/` |
-| Booking form functional + validation | ✅ Full validation with error messages |
 | Semantics & responsiveness correct | ✅ Semantic HTML5, mobile-first CSS |
 | Committed to Git repository | ✅ |
+| Unit tests present | ✅ 30+ tests in `src/tests/` |
+| Booking form functional + validation | ✅ Full validation with error messages |
 | Clear, maintainable code with comments | ✅ JSDoc comments throughout |
 | Edge cases & meaningful error messages | ✅ Empty form, past dates, invalid inputs, API failures |
 | README + setup instructions | ✅ This file |
